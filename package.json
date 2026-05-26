@@ -1,5 +1,5 @@
 {
-  "name": "mcp-forge",
+  "name": "@ojebx/mcp-forge",
   "version": "0.6.0",
   "description": "Compile any OpenAPI or Swagger spec into a working Model Context Protocol (MCP) server in one command.",
   "keywords": ["mcp", "openapi", "swagger", "ai", "claude", "cursor", "anthropic", "tools", "codegen", "model-context-protocol", "postman"],
@@ -10,7 +10,7 @@
     "mcp-forge": "dist/cli.js"
   },
   "files": [
-    "dist",
+    "dist/cli.js",
     "README.md",
     "LICENSE"
   ],
