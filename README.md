@@ -52,6 +52,15 @@ mcp-forge https://api.stripe.com/openapi.json --out ./stripe-mcp
 cd my-mcp && npm install && npm run build && npm start
 ```
 
+API key example with a public OpenAPI spec:
+
+```bash
+mcp-forge https://xquik.com/openapi.json --out ./xquik-mcp --tags Tweets,Users,Trends
+cd xquik-mcp
+cp .env.example .env
+# Set API_APIKEY_KEY to your Xquik API key before calling protected tools.
+```
+
 Wire it into Claude Desktop by adding the resulting `dist/index.js` to `~/Library/Application Support/Claude/claude_desktop_config.json` (or whatever the equivalent is for Cursor/Cline/Windsurf).
 
 ## What gets generated
